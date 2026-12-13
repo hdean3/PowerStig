@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 * Fixed user right identities that kept a trailing period in Windows Server 2025 [#1560](https://github.com/microsoft/PowerStig/issues/1560)
+* Fixed a rule that fails to convert being replaced by a second copy of the rule before it; it is now kept as a manual check with conversionstatus "fail"
 
 ## [4.30.0] - 2026-06-19
 
