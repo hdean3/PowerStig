@@ -1,0 +1,44 @@
+V-277995::*::HardCodedRule(ServiceRule)@{DscResource = 'Service'; Ensure = 'Present'; ServiceName = $null; ServiceState = 'Running'; StartupType = $null; OrganizationValueTestString = 'ServiceName/StartupType is populated with correct AntiVirus service information'}
+V-277998::Users - Create folders/append data - This folder and subfolders  (Note: "Authenticated Users" is acceptable)::Users - Create folders/append data - This folder and subfolders
+V-277998::Users - Create files/write data - Subfolders only   (Note: "Authenticated Users" is acceptable)::Users - Create files/write data - Subfolders only
+V-277998::* - Some system's::Note Some system's
+V-277998::** - Mandatory Label::Note Mandatory Label
+V-278001::Server Operators - Read - This Key and subkeys (Domain controllers only)::Server Operators - Read - This key and subkeys
+V-278002::*::''
+V-278012::*::HardCodedRule(ServiceRule)@{DscResource = 'Service'; Ensure = 'Present'; ServiceName = $null; ServiceState = 'Running'; StartupType = $null; OrganizationValueTestString = 'ServiceName/StartupType is populated with correct Firewall service information'}
+V-278085::Registry HiveHKEY_LOCAL_MACHINE::Registry Hive: HKEY_LOCAL_MACHINE
+V-278085::Registry Path\SYSTEM\CurrentControlSet\Services\Netbt\Parameters\::Registry Path: \SYSTEM\CurrentControlSet\Services\Netbt\Parameters\
+V-278085::Value NameNoNameReleaseOnDemand::Value Name: NoNameReleaseOnDemand
+V-278085::Value TypeREG_DWORD::Value Type: REG_DWORD
+V-278085::Value0x00000001 (1)::Value: 0x00000001 (1)
+V-278101::Registry Path\SOFTWARE\Microsoft\Windows\CurrentVersion\policies\Explorer\::Registry Path: \SOFTWARE\Microsoft\Windows\CurrentVersion\policies\Explorer\
+V-278103::Value0x00000000 (0), 0x00000001 (1)::Value: 0 or 1
+V-278104::0x00000000 (0) - No peering (HTTP Only)::0, 1, 2, 99 or 100
+V-278106::Value: 0x4E2000 (5120000)::Value: 0x004E2000 (5120000)
+V-278131::*::HardCodedRule(RegistryRule)@{DscResource = 'RegistryPolicyFile'; Ensure = 'Present'; Key = 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\PowerShell\Transcription'; ValueName = 'EnableTranscripting'; ValueType = 'Dword'; ValueData = '1'}<splitRule>HardCodedRule(ManualRule)@{DscResource = 'None'; OrganizationValueRequired = $false}
+V-278133::If "Enforce user logon restrictions"::If the "Enforce user logon restrictions"
+V-278140::*::''
+V-278148::*::''
+V-278192::*::HardCodedRule(RootCertificateRule)@{DscResource = 'CertificateDSC'; CertificateName = 'DoD Root CA 3'; Thumbprint = 'D73CA91102A2204A36459ED32213B467D7CE97FB'; Location = $null; OrganizationValueTestString = 'location for DoD Root CA 3 certificate is present'}<splitRule>HardCodedRule(RootCertificateRule)@{DscResource = 'CertificateDSC'; CertificateName = 'DoD Root CA 5'; Thumbprint = '4ECB5CC3095670454DA1CBD410FC921F46B8564B'; Location = $null; OrganizationValueTestString = 'location for DoD Root CA 5 certificate is present'}<splitRule>HardCodedRule(RootCertificateRule)@{DscResource = 'CertificateDSC'; CertificateName = 'DoD Root CA 6'; Thumbprint = 'D37ECF61C0B4ED88681EF3630C4E2FC787B37AEF'; Location = $null; OrganizationValueTestString = 'location for DoD Root CA 6 certificate is present'}
+V-278193::*::HardCodedRule(RootCertificateRule)@{DscResource = 'CertificateDSC'; CertificateName = 'DoD Interoperability Root CA 2'; Thumbprint = $null; Location = $null; OrganizationValueTestString = 'location for DoD Interoperability Root CA 2 certificate is present'}
+V-278194::*::HardCodedRule(RootCertificateRule)@{DscResource = 'CertificateDSC'; CertificateName = 'US DoD CCEB Interoperability Root CA 2'; Thumbprint = $null; Location = $null; OrganizationValueTestString = 'location for US DoD CCEB Interoperability Root CA 2 certificate is present'}
+V-278212::Registry HiveHKEY_LOCAL_MACHINE::Registry Hive: HKEY_LOCAL_MACHINE
+V-278212::Registry Path\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters\::Registry Path: \SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters\
+V-278212::Value NameEnablePlainTextPassword::Value Name: EnablePlainTextPassword
+V-278212::Value TypeREG_DWORD::Value Type: REG_DWORD
+V-278212::Value0x00000000 (0)::Value: 0x00000000 (0)
+V-279918::*::HardCodedRule(AuditPolicyRule)@{DscResource = 'AuditPolicySubcategory'; AuditFlag = 'Failure'; Ensure = 'Present'; Subcategory = 'Handle Manipulation'}
+V-279920::*::HardCodedRule(AuditPolicyRule)@{DscResource = 'AuditPolicySubcategory'; AuditFlag = 'Failure'; Ensure = 'Present'; Subcategory = 'Registry'}
+V-279921::*::HardCodedRule(AuditPolicyRule)@{DscResource = 'AuditPolicySubcategory'; AuditFlag = 'Success'; Ensure = 'Present'; Subcategory = 'Registry'}
+V-285313::*::''
+V-285314::*::''
+V-285315::*::''
+V-285316::*::''
+V-285317::*::''
+V-285318::*::''
+V-285319::*::''
+V-285320::*::''
+V-285321::*::''
+V-285322::*::''
+V-285323::*::''
+V-289259::*::''

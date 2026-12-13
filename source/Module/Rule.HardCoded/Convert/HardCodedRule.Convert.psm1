@@ -23,6 +23,7 @@ using module .\..\..\Rule.WebConfigurationProperty\WebConfigurationPropertyRule.
 using module .\..\..\Rule.WindowsFeature\WindowsFeatureRule.psm1
 using module .\..\..\Rule.WinEventLog\WinEventLogRule.psm1
 using module .\..\..\Rule.AuditSetting\AuditSettingRule.psm1
+using module .\..\..\Rule.RootCertificate\RootCertificateRule.psm1
 using module .\..\..\Rule.SslSettings\SslSettingsRule.psm1
 using module .\..\..\Rule.WindowsFeature\Convert\WindowsFeatureRule.Convert.psm1
 using module .\..\..\Rule.VsphereAcceptanceLevel\VsphereAcceptanceLevelRule.psm1

@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+* Added Microsoft Windows Server 2025 STIG - Ver 1, Rel 4 (DC and MS)
+  * Enforced ten settings that Ver 1, Rel 1 left as manual checks: V-278085, V-278101, V-278133 (DC), V-278178 (MS), V-278180 (MS), V-278181 (MS), V-278212, V-279918, V-279920, V-279921
+  * Set V-278103 (telemetry) from an organizational value; it had no value before
+  * Removed the Server Operators entry from V-278001 on member servers [#1562](https://github.com/microsoft/PowerStig/issues/1562)
+  * Moved the V-278193 and V-278194 thumbprints to organizational values, because DISA no longer publishes them; an empty value skips the rule [#1561](https://github.com/microsoft/PowerStig/issues/1561)
+  * The eleven OpenSSH rules and V-289259 (servicing level) are manual checks
+* Updated HardCodedRule to accept RootCertificateRule
 * Fixed user right identities that kept a trailing period in Windows Server 2025 [#1560](https://github.com/microsoft/PowerStig/issues/1560)
 * Fixed a rule that fails to convert being replaced by a second copy of the rule before it; it is now kept as a manual check with conversionstatus "fail"
 
