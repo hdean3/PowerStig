@@ -11,6 +11,7 @@
 * Updated HardCodedRule to accept RootCertificateRule
 * Fixed user right identities that kept a trailing period in Windows Server 2025 [#1560](https://github.com/microsoft/PowerStig/issues/1560)
 * Fixed a rule that fails to convert being replaced by a second copy of the rule before it; it is now kept as a manual check with conversionstatus "fail"
+* Fixed the Windows Server 2025 configuration stopping on the PNRP and PowerShell-v2 rules, because Server 2025 no longer offers those features (V-278019, V-278026; on domain controllers too)
 
 ## [4.30.0] - 2026-06-19
 
